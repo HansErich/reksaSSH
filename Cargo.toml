@@ -1,0 +1,11 @@
+[package]
+name = "ssh-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = "0.26"
+crossterm = "0.27"
+portable-pty = "0.8"
+expectrl = "0.7"
+uuid = { version = "1", features = ["v4"] }
